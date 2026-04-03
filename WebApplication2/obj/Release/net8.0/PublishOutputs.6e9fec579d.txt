@@ -1,0 +1,7 @@
+D:\Jatin_Singal\WebApplication2\WebApplication2\obj\Release\net8.0\PubTmp\Out\WebApplication2.exe
+D:\Jatin_Singal\WebApplication2\WebApplication2\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+D:\Jatin_Singal\WebApplication2\WebApplication2\obj\Release\net8.0\PubTmp\Out\appsettings.json
+D:\Jatin_Singal\WebApplication2\WebApplication2\obj\Release\net8.0\PubTmp\Out\WebApplication2.dll
+D:\Jatin_Singal\WebApplication2\WebApplication2\obj\Release\net8.0\PubTmp\Out\WebApplication2.deps.json
+D:\Jatin_Singal\WebApplication2\WebApplication2\obj\Release\net8.0\PubTmp\Out\WebApplication2.runtimeconfig.json
+D:\Jatin_Singal\WebApplication2\WebApplication2\obj\Release\net8.0\PubTmp\Out\WebApplication2.pdb
